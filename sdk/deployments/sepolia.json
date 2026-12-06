@@ -1,0 +1,12 @@
+{
+  "chainId": 11155111,
+  "entryPoint": "0x433709009B8330FDa32311DF1C2AFA402eD8D009",
+  "kernelImplementation": "0x6250926dd0309d9deaaeb4a2c413da5f3c4de37a",
+  "kernelImmutableEcdsa": "0x03e2b3c7aab4080935f1e396337a19e0e5f3389a",
+  "kernelFactory": "0x3d6d678742e276b6388fd06c1b8ecd19e2d64c2d",
+  "weightedValidator": "0x83c81ad23A7dA2B73Cb81bd14A2D4CeEE3631866",
+  "compositeKeyVerifier": "0xDFe90F3f030a9DD289DfdbE4a7431B7b56313E3E",
+  "leanSphincsVerifier": "0x911A26244ad217f5992b6540c8171560f86c878b",
+  "staker": null,
+  "gasToken": "0x436ed5a205a867ca7fa843da44b673afa7d0b389"
+}

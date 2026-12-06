@@ -1,0 +1,9 @@
+{
+  "name": "@pq-accounts/ml-dsa-44-experiment",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@noble/post-quantum": "0.7.1"
+  }
+}

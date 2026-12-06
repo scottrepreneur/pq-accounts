@@ -1,0 +1,23 @@
+{
+  "name": "@pq-accounts/sdk",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test:e2e": "bash scripts/test-e2e.sh",
+    "type-check": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@slicekit/wallet": "file:vendor/slicekit-wallet-0.2.0-32b522c.tgz",
+    "viem": "~2.58.10"
+  },
+  "devDependencies": {
+    "@pimlico/alto": "0.0.21",
+    "@types/node": "^26.6.11",
+    "alto-glamsterdam": "npm:@pimlico/alto@0.0.0-main.20261202T095933",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

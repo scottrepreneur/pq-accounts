@@ -1,0 +1,7 @@
+minimumReleaseAgeExclude:
+  - '@slicekit/abi@0.2.0'
+  - '@slicekit/wallet@0.2.0'
+allowBuilds:
+  msgpackr-extract: false
+  protobufjs: false
+  esbuild: false

@@ -1,0 +1,15 @@
+.env*
+!.env.example
+
+contracts/out/
+contracts/cache/
+contracts/bin/
+
+node_modules/
+experiments/slice-kernel/.slice-wallet/
+sdk/.cache/
+experiments/ml-dsa-44/.deps/
+.DS_Store
+
+# Local secret-resolution helper (template: environment.example.sh)
+environment.sh
